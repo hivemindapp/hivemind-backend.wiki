@@ -292,3 +292,46 @@ mutation createPost {
   }
 }
 ```
+
+## Create a new comment on a post
+
+#### Sample request mutation
+
+```
+mutation createComment{
+  createComment(input:{
+    content: "Bzzzz I'm a bee!"
+		userId: 1
+    postId: 1
+    }
+  ){
+		content
+    upvotes
+    downvotes
+    user {
+      id
+      username
+      avatar
+    }
+  }
+}
+```
+
+#### Sample response
+
+```
+{
+  "data": {
+    "createComment": {
+      "content": "Bzzzz I'm a bee!",
+      "upvotes": null,
+      "downvotes": null,
+      "user": {
+        "id": "1",
+        "username": "Moro Burrows",
+        "avatar": "https://loremflickr.com/110/180/bear"
+      }
+    }
+  }
+}
+```
