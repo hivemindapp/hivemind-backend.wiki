@@ -301,11 +301,11 @@ mutation createPost {
 mutation createComment{
   createComment(input:{
     content: "Bzzzz I'm a bee!"
-		userId: 1
+    userId: 1
     postId: 1
     }
   ){
-		content
+    content
     upvotes
     downvotes
     user {
