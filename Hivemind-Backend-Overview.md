@@ -148,6 +148,95 @@ query {
 }
 ```
 
+### Get post details
+
+#### Sample request query
+
+```
+query {
+  post(id: 1) {
+    id
+    title
+    description
+    image
+    upvotes
+    downvotes
+    user {
+      id
+      username
+      avatar
+    }
+    comments {
+      id
+      content
+      upvotes
+      downvotes
+      user {
+        id
+        username
+        avatar
+      }
+    }
+  }
+}
+```
+
+#### Sample response
+
+```
+{
+  "data": {
+    "post": {
+      "id": "1",
+      "title": "Gibbous ululate cat unutterable daemoniac antediluvian.",
+      "description": "Noisome accursed singular daemoniac gibbous manuscript immemorial. Cat unutterable spectral indescribable. Loathsome hideous ululate furtive madness. Antiquarian amorphous foetid. Gambrel ululate antediluvian daemoniac.",
+      "image": "https://loremflickr.com/333/615/bees,beehive",
+      "upvotes": 6,
+      "downvotes": 7,
+      "user": {
+        "id": "1",
+        "username": "Moro Burrows",
+        "avatar": "https://loremflickr.com/110/180/bear"
+      },
+      "comments": [
+        {
+          "id": "1",
+          "content": "Before I do your bidding, manling, I must cleanse the way between us. You've put a water burden on me that I'm not sure I care to support. But we Fremen pay our debts",
+          "upvotes": 2,
+          "downvotes": 6,
+          "user": {
+            "id": "2",
+            "username": "Carcharoth",
+            "avatar": "https://loremflickr.com/125/104/bear"
+          }
+        },
+        {
+          "id": "2",
+          "content": "A popular man arouses the jealousy of the powerful.",
+          "upvotes": 6,
+          "downvotes": 1,
+          "user": {
+            "id": "2",
+            "username": "Carcharoth",
+            "avatar": "https://loremflickr.com/125/104/bear"
+          }
+        },
+        {
+          "id": "3",
+          "content": "To attempt an understanding of Muad'Dib without understanding his mortal enemies, the Harkonnens, is to attempt seeing Truth without knowing Falsehood. It is the attempt to see the Light without knowing Darkness. It cannot be.",
+          "upvotes": 3,
+          "downvotes": 4,
+          "user": {
+            "id": "2",
+            "username": "Carcharoth",
+            "avatar": "https://loremflickr.com/125/104/bear"
+          }
+        }
+      ]
+    }
+  }
+}
+```
 ## Mutations
 
 ## Create a new post
