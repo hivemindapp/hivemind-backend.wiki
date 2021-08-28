@@ -154,5 +154,52 @@ query {
 
 #### Sample request mutation
 
+```
+mutation createPost {
+  createPost(input: {
+      title: "Help! A swarm!"
+      description: "Holy swarmoly, I could use a hand here!"
+      image: "https://loremflickr.com/119/211/swarm"
+      userId: 14
+    }
+  ){ 
+     id
+     title
+     description
+     image
+     upvotes
+     downvotes
+     createdAt
+     updatedAt
+     user {
+       id
+       username
+       avatar
+     }
+    }
+}
+```
+
 #### Sample response
 
+```
+{
+  "data": {
+    "createPost": {
+      "id": "32",
+      "title": "Help! A swarm!",
+      "description": "Holy swarmoly, I could use a hand here!",
+      "image": "https://loremflickr.com/119/211/swarm",
+      "upvotes": null,
+      "downvotes": null,
+      "createdAt": "2021-08-28T21:10:57Z",
+      "updatedAt": "2021-08-28T21:10:57Z",
+      "user": {
+        "id": "14",
+        "username": "Halfred Greenhand",
+        "avatar": "https://loremflickr.com/192/230/bear"
+      }
+    }
+  }
+}
+```
