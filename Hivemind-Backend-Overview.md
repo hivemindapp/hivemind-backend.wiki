@@ -244,29 +244,36 @@ query {
 #### Sample request mutation
 
 ```
-mutation createPost {
-  createPost(input: {
-      title: "Help! A swarm!"
-      description: "Holy swarmoly, I could use a hand here!"
-      image: "https://loremflickr.com/119/211/swarm"
-      userId: 14
-    }
-  ){ 
-     id
-     title
-     description
-     image
-     upvotes
-     downvotes
-     createdAt
-     updatedAt
-     user {
-       id
-       username
-       avatar
-     }
-    }
+mutation createPost($input: CreatePostInput!) {
+  createPost(
+    input: $input
+  ) {
+    id
+    title
+    description
+    image
+    upvotes
+    downvotes
+    createdAt
+    updatedAt
+    user {
+      id
+      username
+      avatar
+    }   
+  }
 }
+```
+
+And the `$input` variable should look like (JSON):
+
+```json
+{"input": {
+  "title": "Help! A swarm!",
+  "description": "Holy swarmoly, I could use a hand here!",
+  "image": "https://loremflickr.com/119/211/swarm",
+  "userId": 14
+}}
 ```
 
 #### Sample response
