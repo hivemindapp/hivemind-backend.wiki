@@ -13,7 +13,7 @@ query {
   posts {
     id
     title
-    image
+    imageUrls
     upvotes
     downvotes
     createdAt
@@ -33,42 +33,65 @@ query {
   "data": {
     "posts": [
       {
-        "id": "11",
-        "title": "Dank abnormal madness amorphous swarthy squamous.",
-        "image": "https://loremflickr.com/690/349/bees,beehive",
+        "id": "58",
+        "title": "Charnel tentacles dank blasphemous fungus gibbous gibbering stench.",
+        "imageUrls": [
+          "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBKZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--49f6156925b69df42934d2004286f6f2078b6a0b/test-image1.jpg"
+        ],
         "upvotes": 7,
-        "downvotes": 6,
-        "createdAt": "2021-08-28T19:53:39Z",
+        "downvotes": 10,
+        "createdAt": "2021-09-01T23:31:31Z",
         "user": {
-          "id": "14",
-          "username": "Halfred Greenhand",
-          "avatar": "https://loremflickr.com/192/230/bear"
+          "id": "21",
+          "username": "Wilibald Bolger",
+          "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBDQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3d0ed00eaf7addd2df76acd5b397be3154442de2/test-image2.jpg"
         }
       },
       {
-        "id": "12",
-        "title": "Mortal antiquarian gibbous daemoniac gambrel indescribable.",
-        "image": "https://loremflickr.com/333/671/bees,beehive",
-        "upvotes": 10,
-        "downvotes": 6,
-        "createdAt": "2021-08-28T19:53:39Z",
+        "id": "57",
+        "title": "Non-euclidean fainted abnormal gambrel unutterable madness unmentionable stench manuscript.",
+        "imageUrls": [
+          "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBKUT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--e9bb9964258bdfe18f2167c68ee2aca1fc2f9ec4/test-image1.jpg"
+        ],
+        "upvotes": 2,
+        "downvotes": 7,
+        "createdAt": "2021-09-01T23:31:31Z",
         "user": {
-          "id": "14",
-          "username": "Halfred Greenhand",
-          "avatar": "https://loremflickr.com/192/230/bear"
+          "id": "21",
+          "username": "Wilibald Bolger",
+          "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBDQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3d0ed00eaf7addd2df76acd5b397be3154442de2/test-image2.jpg"
         }
       },
       {
-        "id": "24",
-        "title": "Squamous hideous abnormal dank noisome.",
-        "image": "https://loremflickr.com/348/222/bees,beehive",
-        "upvotes": 9,
-        "downvotes": 9,
-        "createdAt": "2021-08-28T19:53:39Z",
+        "id": "56",
+        "title": "Unmentionable antediluvian noisome mortal unnamable furtive.",
+        "imageUrls": [
+          "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBKQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--e7419be05c2ec07663b1806b4feefd824db60462/test-image1.jpg"
+        ],
+        "upvotes": 4,
+        "downvotes": 10,
+        "createdAt": "2021-09-01T23:31:31Z",
         "user": {
-          "id": "15",
-          "username": "Beregond",
-          "avatar": "https://loremflickr.com/119/211/bear"
+          "id": "21",
+          "username": "Wilibald Bolger",
+          "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBDQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3d0ed00eaf7addd2df76acd5b397be3154442de2/test-image2.jpg"
+        }
+      },
+      {
+        "id": "55",
+        "title": "Spectral eldritch daemoniac comprehension gibbous ululate mortal.",
+        "imageUrls": [
+          "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBJUT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--21d97e79df26d73fe9e2d072dcf65ad3771e2777/test-image1.jpg",
+          "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBJZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--02ed9639c894e2256582ed746a5807b9e81640ca/test-image2.jpg",
+          "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBJdz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--993725f650c6aa816d08e548a68f43eb523704c5/test-image3.jpg"
+        ],
+        "upvotes": 4,
+        "downvotes": 3,
+        "createdAt": "2021-09-01T23:31:30Z",
+        "user": {
+          "id": "21",
+          "username": "Wilibald Bolger",
+          "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBDQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3d0ed00eaf7addd2df76acd5b397be3154442de2/test-image2.jpg"
         }
       }
     ]
@@ -85,7 +108,7 @@ query {
   userPosts(userId: 14) {
     id
     title
-    image
+    imageUrls
     upvotes
     downvotes
     createdAt
@@ -105,42 +128,33 @@ query {
   "data": {
     "userPosts": [
       {
-        "id": "11",
-        "title": "Dank abnormal madness amorphous swarthy squamous.",
-        "image": "https://loremflickr.com/690/349/bees,beehive",
-        "upvotes": 7,
-        "downvotes": 6,
-        "createdAt": "2021-08-28T19:53:39Z",
+        "id": "60",
+        "title": "Non-euclidean lurk hideous swarthy ululate foetid eldritch amorphous squamous.",
+        "imageUrls": [
+          "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBLQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--38da58501535f6853c4002a2db6fc41ab09b7a32/test-image1.jpg"
+        ],
+        "upvotes": 5,
+        "downvotes": 7,
+        "createdAt": "2021-09-01T23:31:31Z",
         "user": {
-          "id": "14",
-          "username": "Halfred Greenhand",
-          "avatar": "https://loremflickr.com/192/230/bear"
+          "id": "21",
+          "username": "Wilibald Bolger",
+          "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBDQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3d0ed00eaf7addd2df76acd5b397be3154442de2/test-image2.jpg"
         }
       },
       {
-        "id": "12",
-        "title": "Mortal antiquarian gibbous daemoniac gambrel indescribable.",
-        "image": "https://loremflickr.com/333/671/bees,beehive",
-        "upvotes": 10,
-        "downvotes": 6,
-        "createdAt": "2021-08-28T19:53:39Z",
+        "id": "59",
+        "title": "Furtive effulgence cat amorphous.",
+        "imageUrls": [
+          "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBKdz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--4026d6a520e3a63d6b344d1e3d81aa54ba9c05c1/test-image1.jpg"
+        ],
+        "upvotes": 5,
+        "downvotes": 3,
+        "createdAt": "2021-09-01T23:31:31Z",
         "user": {
-          "id": "14",
-          "username": "Halfred Greenhand",
-          "avatar": "https://loremflickr.com/192/230/bear"
-        }
-      },
-      {
-        "id": "13",
-        "title": "Stygian furtive noisome gambrel effulgence decadent tentacles foetid unnamable.",
-        "image": "https://loremflickr.com/595/470/bees,beehive",
-        "upvotes": 1,
-        "downvotes": 6,
-        "createdAt": "2021-08-28T19:53:39Z",
-        "user": {
-          "id": "14",
-          "username": "Halfred Greenhand",
-          "avatar": "https://loremflickr.com/192/230/bear"
+          "id": "21",
+          "username": "Wilibald Bolger",
+          "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBDQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3d0ed00eaf7addd2df76acd5b397be3154442de2/test-image2.jpg"
         }
       }
     ]
@@ -154,11 +168,11 @@ query {
 
 ```
 query {
-  post(id: 1) {
+  post(id: 125) {
     id
     title
     description
-    image
+    imageUrls
     upvotes
     downvotes
     user {
@@ -187,49 +201,40 @@ query {
 {
   "data": {
     "post": {
-      "id": "1",
-      "title": "Gibbous ululate cat unutterable daemoniac antediluvian.",
-      "description": "Noisome accursed singular daemoniac gibbous manuscript immemorial. Cat unutterable spectral indescribable. Loathsome hideous ululate furtive madness. Antiquarian amorphous foetid. Gambrel ululate antediluvian daemoniac.",
-      "image": "https://loremflickr.com/333/615/bees,beehive",
-      "upvotes": 6,
-      "downvotes": 7,
+      "id": "105",
+      "title": "Hideous stench gibbering decadent mortal lurk.",
+      "description": "Fainted tenebrous decadent effulgence. Iridescence unutterable immemorial. Gibbering tentacles daemoniac unnamable unmentionable gambrel. Stench effulgence tentacles.",
+      "imageUrls": [
+        "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBldz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--496b761a31307334900d6ad71f3554d16cb1ef75/test-image5.jpg"
+      ],
+      "upvotes": 1,
+      "downvotes": 6,
       "user": {
-        "id": "1",
-        "username": "Moro Burrows",
-        "avatar": "https://loremflickr.com/110/180/bear"
+        "id": "32",
+        "username": "Sagroth",
+        "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBiUT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c42ed047cc433842922d489f6e99a68cb8577604/test-image4.jpg"
       },
       "comments": [
         {
-          "id": "1",
-          "content": "Before I do your bidding, manling, I must cleanse the way between us. You've put a water burden on me that I'm not sure I care to support. But we Fremen pay our debts",
-          "upvotes": 2,
-          "downvotes": 6,
+          "id": "284",
+          "content": "Repression makes a religion flourish.",
+          "upvotes": 5,
+          "downvotes": 9,
           "user": {
-            "id": "2",
-            "username": "Carcharoth",
-            "avatar": "https://loremflickr.com/125/104/bear"
+            "id": "35",
+            "username": "Ar-Sakalthôr",
+            "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBjQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8ead6b14acd6ea455aa401abe850e27a12abc124/test-image4.jpg"
           }
         },
         {
-          "id": "2",
-          "content": "A popular man arouses the jealousy of the powerful.",
-          "upvotes": 6,
-          "downvotes": 1,
+          "id": "285",
+          "content": "They tried and died.",
+          "upvotes": 10,
+          "downvotes": 7,
           "user": {
-            "id": "2",
-            "username": "Carcharoth",
-            "avatar": "https://loremflickr.com/125/104/bear"
-          }
-        },
-        {
-          "id": "3",
-          "content": "To attempt an understanding of Muad'Dib without understanding his mortal enemies, the Harkonnens, is to attempt seeing Truth without knowing Falsehood. It is the attempt to see the Light without knowing Darkness. It cannot be.",
-          "upvotes": 3,
-          "downvotes": 4,
-          "user": {
-            "id": "2",
-            "username": "Carcharoth",
-            "avatar": "https://loremflickr.com/125/104/bear"
+            "id": "35",
+            "username": "Ar-Sakalthôr",
+            "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBjQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8ead6b14acd6ea455aa401abe850e27a12abc124/test-image4.jpg"
           }
         }
       ]
@@ -238,6 +243,10 @@ query {
 }
 ```
 ## Mutations
+
+## Create a direct upload
+
+Coming soon... 
 
 ## Create a new post
 
@@ -251,7 +260,7 @@ mutation createPost($input: CreatePostInput!) {
     id
     title
     description
-    image
+    imageUrls
     upvotes
     downvotes
     createdAt
@@ -271,10 +280,12 @@ And the `$input` variable should look like (JSON):
 {"input": {
   "title": "Help! A swarm!",
   "description": "Holy swarmoly, I could use a hand here!",
-  "image": "https://loremflickr.com/119/211/swarm",
+  "imageIds": ["FSDDsknfaldA235RFsbfwgd08", "NNEDJDKsdf362DSFKJBSDnkdjfhsdf934"],
   "userId": 14
 }}
 ```
+
+NOTE: The `imageIds` here will need to be an array of `signed_id`s that we've sent back from the `createDirectUpload` mutation
 
 #### Sample response
 
@@ -285,7 +296,10 @@ And the `$input` variable should look like (JSON):
       "id": "32",
       "title": "Help! A swarm!",
       "description": "Holy swarmoly, I could use a hand here!",
-      "image": "https://loremflickr.com/119/211/swarm",
+      "imageUrls": [
+        "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBldz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--496b761a31307334900d6ad71f3554d16cb1ef75/test-image5.jpg",
+        "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBldz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--496b761a31307334900d6ad71f3554d16cb1ef75/test-image5.jpg"
+      ],
       "upvotes": null,
       "downvotes": null,
       "createdAt": "2021-08-28T21:10:57Z",
@@ -293,7 +307,7 @@ And the `$input` variable should look like (JSON):
       "user": {
         "id": "14",
         "username": "Halfred Greenhand",
-        "avatar": "https://loremflickr.com/192/230/bear"
+        "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBldz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--496b761a31307334900d6ad71f3554d16cb1ef75/test-image5.jpg"
       }
     }
   }
@@ -336,7 +350,7 @@ mutation createComment{
       "user": {
         "id": "1",
         "username": "Moro Burrows",
-        "avatar": "https://loremflickr.com/110/180/bear"
+        "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBldz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--496b761a31307334900d6ad71f3554d16cb1ef75/test-image5.jpg"
       }
     }
   }
