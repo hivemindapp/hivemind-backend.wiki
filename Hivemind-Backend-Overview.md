@@ -252,7 +252,7 @@ query {
 mutation createDirectUpload {
   createDirectUpload(input: {
     attributes: {
-      filename: "dev.to"
+      filename: "image.jpg"
       contentType: "image/jpeg"
       checksum: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAB9QAAAPg..."
       byteSize: 2019
