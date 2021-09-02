@@ -246,7 +246,39 @@ query {
 
 ## Create a direct upload
 
-Coming soon... 
+#### Sample request mutation
+
+```
+mutation createDirectUpload {
+  createDirectUpload(input: {
+    attributes: {
+      filename: "dev.to"
+      contentType: "image/jpeg"
+      checksum: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAB9QAAAPg..."
+      byteSize: 2019
+    }
+  } ) { 
+    directUpload {
+      signedBlobId
+    }
+  }
+}
+
+```
+
+#### Sample response
+
+```
+{
+  "data": {
+    "createDirectUpload": {
+      "directUpload": {
+        "signedBlobId": "eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBWXM9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c2f1caa750c8523d127dd239987ce20656499bd3"
+      }
+    }
+  }
+}
+```
 
 ## Create a new post
 
