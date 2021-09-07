@@ -388,3 +388,31 @@ mutation createComment{
   }
 }
 ```
+
+## Create a new user
+
+#### Sample request mutation
+
+```
+mutation createUser {
+  createUser(input: {
+    username: "testusername",
+  }) {
+    id
+    username
+  }
+}
+```
+
+#### Sample response
+
+```
+{
+  "data": {
+    "createUser": {
+      "id": "1",
+      "username": "testusername"
+    }
+  }
+}
+```
