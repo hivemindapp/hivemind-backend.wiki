@@ -242,6 +242,39 @@ query {
   }
 }
 ```
+
+### Get user details
+
+#### Sample request query
+
+```
+query {
+  user(id: 1) {
+    id
+    username
+    region
+    biography
+    avatar
+  }
+}
+```
+
+#### Sample response
+
+```
+{
+  "data": {
+    "user": {
+      "id": "1",
+      "username": "Caranthir",
+      "region": "Isle of Meneltarma",
+      "biography": "Sing all ye joyful!",
+      "avatar": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--096e8e25879c68232c5fada3f1364db0b081ad7c/test-image4.jpg",
+      }
+   }
+}
+```
+
 ## Mutations
 
 ## Create a direct upload
